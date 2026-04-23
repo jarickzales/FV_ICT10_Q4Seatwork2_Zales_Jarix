@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Python Modules and Pacakges</title>
+    <py-config>
+        packages = ['numpy', 'matplotlib']
+    </py-config>
+</head>
+<body>
+
+<style>
+
+    body{
+        font-family: 'Gill Sans Mt';
+        background-color: lightyellow;
+    }
+
+    .listbackground{
+        background-color: white;
+        color: black;
+        margin: 200px auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 50px;
+        width: 700px;
+    }
+    #msg{
+        white-space: pre-line;
+    }
+    body{
+            background-image: linear-gradient(to right, rgba(255, 82, 82, 0.893), rgba(57, 177, 44, 0.653), rgba(255, 242, 0, 0.723), rgba(32, 50, 181, 0.653));
+        }
+    .listbackground{
+        margin-top: 225px;
+        border-radius: 10px;
+    }
+    #intrams_list{
+        background-image: linear-gradient(to right, rgba(255, 82, 82, 1), rgba(57, 177, 44, 1), rgba(255, 242, 0, 1), rgba(32, 50, 181, 1));
+    }
+</style>
+
+
+<div class="listbackground">
+    <h1>Classmate list</h1><br>
+    <h2>Add a classmate</h2>
+            <input type="text" id="name" name="name" placeholder="Name" class="form-control">
+            <br>
+            <input type="text" id="section" name="section" placeholder="Section" class="form-control">
+            <br>
+            <input type="text" id="subject" name="subject" placeholder="Favorite Subject" class="form-control">
+            <br>
+    <button class="btn btn-primary form-control" id="add" py-click="add_classmates">Add Data</button><br>
+    <button class="btn btn-primary form-control" id="show" py-click="show_classmates">Show here</button>
+    <br>
+    <p id="msg"></p>
+</div>        
+
+
+<script type="py" src="main.py"></script>
+
+</body>
+</html>
